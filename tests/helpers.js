@@ -9,7 +9,11 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export async function createTestContext() {
   const directory = mkdtempSync(path.join(os.tmpdir(), "interactive-fiction-test-"));
   process.env.DATABASE_URL = `file:${path.join(directory, "test.db")}`;
-  execFileSync("npx", ["prisma", "migrate", "deploy"], {
+  execFileSync(process.execPath, [
+    path.join(root, "node_modules", "prisma", "build", "index.js"),
+    "migrate",
+    "deploy",
+  ], {
     cwd: root,
     env: process.env,
     stdio: "pipe",
