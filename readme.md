@@ -94,18 +94,6 @@ Errors use `400` for invalid input, `404` for missing records, and `409` for res
 
 Both feature areas are integrated in this working tree. No remote push has been made.
 
-## Demo and defense walkthrough
-
-For a 3–5 minute recording:
-
-1. Show the seeded Blackrock story and play it through a couple of scenes.
-2. Create a draft with a start scene, a dead end, and an unreachable scene; publish to show the `409` diagnostics.
-3. Connect the scenes, mark the ending, publish successfully, then play through to an ending.
-4. Refresh mid-play to show the URL resumes the server-stored playthrough.
-5. Explain the three rules and why `Choice` uses two named relations to `Scene`.
-
-Defense points: `400` represents invalid input (a cross-story choice); `404` means a record does not exist; `409` means an otherwise valid action conflicts with the current graph or playthrough state. BFS is cycle-safe because each scene is visited once.
-
 ## Known limitation
 
 Editing a published story's scenes or choices does not automatically unpublish it. Revalidate and publish again after graph changes.
