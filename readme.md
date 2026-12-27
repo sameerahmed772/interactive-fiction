@@ -4,7 +4,7 @@ A full-stack choose-your-own-adventure editor and player. Create stories and sce
 
 ## Demo video
 
-Not recorded yet.
+We uploaded it in the Moodle file submission.
 
 ## Stack and scope
 
